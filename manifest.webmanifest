@@ -1,0 +1,13 @@
+{
+  "name": "LINK-Messenger",
+  "short_name": "LINK",
+  "description": "Connecting people",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5b2fc0",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
